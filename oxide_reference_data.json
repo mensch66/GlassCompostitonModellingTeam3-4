@@ -1,0 +1,143 @@
+{
+  "cations": {
+    "Si": {
+      "4": 0.26
+    },
+    "Na": {
+      "1": 1.02
+    },
+    "Ca": {
+      "2": 1.00
+    },
+    "Al": {
+      "3": 0.53
+    },
+    "B": {
+      "3": 0.20
+    },
+    "K": {
+      "1": 1.38
+    },
+    "Mg": {
+      "2": 0.72
+    },
+    "Li": {
+      "1": 0.76
+    },
+    "Ba": {
+      "2": 1.35
+    },
+    "Sr": {
+      "2": 1.18
+    },
+    "Zn": {
+      "2": 0.74
+    },
+    "Pb": {
+      "2": 1.19
+    },
+    "Ti": {
+      "3": 0.81,
+      "4": 0.745
+    },
+    "Fe": {
+      "2": 0.92,
+      "3": 0.79
+    },
+    "P": {
+      "5": 0.35
+    }
+  },
+  "oxides": {
+    "SiO2": {
+      "molar_mass": 60.0843,
+      "bond_dissociation_energy": 800,
+      "oxygen_atoms": 2,
+      "cation": "Si"
+    },
+    "Na2O": {
+      "molar_mass": 61.979,
+      "bond_dissociation_energy": 250,
+      "oxygen_atoms": 1,
+      "cation": "Na"
+    },
+    "CaO": {
+      "molar_mass": 56.077,
+      "bond_dissociation_energy": 460,
+      "oxygen_atoms": 1,
+      "cation": "Ca"
+    },
+    "Al2O3": {
+      "molar_mass": 101.961,
+      "bond_dissociation_energy": 600,
+      "oxygen_atoms": 3,
+      "cation": "Al"
+    },
+    "B2O3": {
+      "molar_mass": 69.618,
+      "bond_dissociation_energy": 500,
+      "oxygen_atoms": 3,
+      "cation": "B"
+    },
+    "K2O": {
+      "molar_mass": 94.196,
+      "bond_dissociation_energy": 200,
+      "oxygen_atoms": 1,
+      "cation": "K"
+    },
+    "MgO": {
+      "molar_mass": 40.304,
+      "bond_dissociation_energy": 400,
+      "oxygen_atoms": 1,
+      "cation": "Mg"
+    },
+    "Li2O": {
+      "molar_mass": 29.881,
+      "bond_dissociation_energy": 300,
+      "oxygen_atoms": 1,
+      "cation": "Li"
+    },
+    "BaO": {
+      "molar_mass": 153.326,
+      "bond_dissociation_energy": 350,
+      "oxygen_atoms": 1,
+      "cation": "Ba"
+    },
+    "SrO": {
+      "molar_mass": 103.619,
+      "bond_dissociation_energy": 380,
+      "oxygen_atoms": 1,
+      "cation": "Sr"
+    },
+    "ZnO": {
+      "molar_mass": 81.379,
+      "bond_dissociation_energy": 450,
+      "oxygen_atoms": 1,
+      "cation": "Zn"
+    },
+    "PbO": {
+      "molar_mass": 223.199,
+      "bond_dissociation_energy": 300,
+      "oxygen_atoms": 1,
+      "cation": "Pb"
+    },
+    "TiO2": {
+      "molar_mass": 79.866,
+      "bond_dissociation_energy": 700,
+      "oxygen_atoms": 2,
+      "cation": "Ti"
+    },
+    "Fe2O3": {
+      "molar_mass": 159.688,
+      "bond_dissociation_energy": 550,
+      "oxygen_atoms": 3,
+      "cation": "Fe"
+    },
+    "P2O5": {
+      "molar_mass": 141.945,
+      "bond_dissociation_energy": 900,
+      "oxygen_atoms": 5,
+      "cation": "P"
+    }
+  }
+} 
